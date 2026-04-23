@@ -1,0 +1,350 @@
+:root {
+  color-scheme: normal;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f8f8fb;
+  color: #0a0e16;
+}
+
+body.dark {
+  background: #141625;
+  color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--surface);
+  color: var(--text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+}
+
+:root {
+  --surface: #f8f8fb;
+  --panel: #ffffff;
+  --panel-secondary: #f3f3f5;
+  --text: #0a0e16;
+  --muted: #888eb0;
+  --border: #dfe3fa;
+  --btn-primary: #7c5dfa;
+  --btn-primary-hover: #9277ff;
+  --btn-secondary: #f9fafc;
+  --danger: #ec5757;
+  --success: #33d69f;
+  --pending: #ff8f00;
+  --draft: #373b53;
+}
+
+body.dark {
+  --surface: #141625;
+  --panel: #1e2139;
+  --panel-secondary: #252945;
+  --text: #ffffff;
+  --muted: #888eb0;
+  --border: #252945;
+  --btn-primary: #7c5dfa;
+  --btn-primary-hover: #9277ff;
+  --btn-secondary: #252945;
+  --danger: #ec5757;
+  --success: #33d69f;
+  --pending: #ff8f00;
+  --draft: #888eb0;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 24px;
+  background: var(--surface);
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.app-subtitle {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 24px;
+  background: var(--panel);
+  color: var(--text);
+  padding: 12px 18px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--btn-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--btn-primary-hover);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: white;
+}
+
+.section-panel {
+  background: var(--panel);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 10px 40px rgba(72, 84, 159, 0.1);
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-checkbox input {
+  width: 16px;
+  height: 16px;
+}
+
+.invoice-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.invoice-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  background: var(--panel);
+  box-shadow: 0 10px 20px rgba(72, 84, 159, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.invoice-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border);
+}
+
+.invoice-card__left {
+  display: grid;
+  gap: 12px;
+}
+
+.invoice-id {
+  font-weight: 700;
+}
+
+.invoice-client {
+  color: var(--muted);
+}
+
+.invoice-due {
+  color: var(--muted);
+}
+
+.invoice-total {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 96px;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-paid {
+  background: rgba(51, 214, 159, 0.12);
+  color: var(--success);
+}
+
+.status-pending {
+  background: rgba(255, 143, 0, 0.12);
+  color: var(--pending);
+}
+
+.status-draft {
+  background: rgba(55, 59, 83, 0.08);
+  color: var(--draft);
+}
+
+.item-row {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.input-group {
+  display: grid;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.input-group input,
+.input-group textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-secondary);
+  color: var(--text);
+  padding: 12px;
+}
+
+.input-group textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.input-error {
+  border-color: #ec5757;
+}
+
+.error-text {
+  color: #ec5757;
+  font-size: 0.85rem;
+}
+
+.details-panel {
+  display: grid;
+  gap: 24px;
+}
+
+.details-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.detail-label {
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.detail-value {
+  font-weight: 700;
+}
+
+.main-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 14, 22, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 1000;
+}
+
+.modal {
+  width: min(100%, 420px);
+  background: var(--panel);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 20px 60px rgba(10, 14, 22, 0.25);
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+@media (min-width: 768px) {
+  .page-shell {
+    padding: 40px;
+  }
+
+  .invoice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-shell {
+    padding: 48px;
+  }
+
+  .invoice-card {
+    gap: 32px;
+  }
+}
